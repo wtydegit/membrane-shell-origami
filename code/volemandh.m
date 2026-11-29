@@ -1,0 +1,34 @@
+%废料，计算高度执行器在高度为14.5下的体积：
+b=0.025;
+x10=[0,0,0];
+x20=[b,0,0];
+x30=[0,b,0];
+x40=[b,b,0];
+x50=[0,b/2,0];
+x60=[b,b/2,0];
+x70=[b/2,b/2,0];
+x0=[x10;x20;x30;x40;x50;x60;x70];
+con=[1,5,7;1,7,2;7,6,2;3,5,7;3,7,4;7,4,6];
+%figure;
+%animation(con,x0)
+%test sccessfully!
+h=0:0.1:25;
+h=h*0.001;
+%data=xlsread("E:\1219\gao03.xlsx");
+%qiya=data(:,1);
+%h=data(:,2);
+%qiya=qisp2;
+%h=yasp;
+%h=h*10^-3;
+h2=0.025-h;%执行器的高度
+n=length(h);
+alpha=2*asin(h2/b);
+%figure(1);
+%plot(h,alpha*180/pi)
+for i=1:length(h)
+    %V1(i)=b*b*h2(i)-1/4*b*h2(i)*sqrt(b^2-h2(i)^2)-1/12*sqrt(b^2-h2(i)^2)*(b*h2(i)-1/4*h2(i)*sqrt(b^2-h2(i)^2));
+    V(i)=b*b*h2(i)-1/2*b*h2(i)*sqrt(b^2-h2(i)^2)+1/12*sqrt(b^2-h2(i)^2)*h2(i)*b;
+end
+figure(2);
+plot(h,V-V(1));
+V(146)-V(1)
