@@ -17,8 +17,10 @@
   - Scripts in qipan82mm/: checkerboard-based displacement and pose measurement
 
   ## Data
-  - Files 1226/compression, bending, bendingk and torsion: model validation data for Figures 4A-4C
+  - 压缩.xlsx / 弯曲.xlsx / 弯曲k.xlsx / 扭转.xlsx: model validation data (theory versus experiment) for Figures 4A-4C
   - length2.xlsx and data.xlsx: crease width series (2.2/2.0/1.8 mm), Figure 4F
   - datathickness.xlsx / thickness.xlsx: crease thickness series
   - ExportAll folders: raw exports of the Keysight 34470A instrument during the basic force tests
   - TPU单轴测试数据.xlsx: uniaxial tension data of the TPU films
+  - qipan82mm/: checkerboard displacement measurements and Euler angle data, Figure 4D
+  - qipan/try1-try5 and qipan/zitaiimages: experiment photos and calibration records of the checkerboard pose detection method, Figure S3
